@@ -1,0 +1,8 @@
+﻿  HW1_Main_Open.cpp
+C:\Users\PC\Desktop\HW1_Open_24\HW1_Open_24\HW1_Open_24\HW1_SogangEditor_Open.h(44,7): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'HW1_Main_Open.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\PC\Desktop\HW1_Open_24\HW1_Open_24\HW1_Open_24\HW1_SogangEditor_Open.h(44,18): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'HW1_Main_Open.cpp'을(를) 컴파일하는 중)
+  
+  HW1_Open_24.vcxproj -> C:\Users\PC\Desktop\HW1_Open_24\HW1_Open_24\x64\Debug\HW1_Open_24.exe
